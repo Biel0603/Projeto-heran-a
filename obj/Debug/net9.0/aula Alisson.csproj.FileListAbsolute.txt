@@ -1,0 +1,28 @@
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\bin\Debug\net9.0\aula Alisson.exe
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\bin\Debug\net9.0\aula Alisson.deps.json
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\bin\Debug\net9.0\aula Alisson.runtimeconfig.json
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\bin\Debug\net9.0\aula Alisson.dll
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\bin\Debug\net9.0\aula Alisson.pdb
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\aula Alisson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\aula Alisson.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\aula Alisson.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\aula Alisson.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\aula Alisson.dll
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\refint\aula Alisson.dll
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\aula Alisson.pdb
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\aula Alisson.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Documentos\aula Alisson\obj\Debug\net9.0\ref\aula Alisson.dll
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\bin\Debug\net9.0\aula Alisson.exe
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\bin\Debug\net9.0\aula Alisson.deps.json
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\bin\Debug\net9.0\aula Alisson.runtimeconfig.json
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\bin\Debug\net9.0\aula Alisson.dll
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\bin\Debug\net9.0\aula Alisson.pdb
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\aula Alisson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\aula Alisson.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\aula Alisson.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\aula Alisson.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\aula Alisson.dll
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\refint\aula Alisson.dll
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\aula Alisson.pdb
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\aula Alisson.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Documentos\Aula Ali (14 de agosto)\obj\Debug\net9.0\ref\aula Alisson.dll
